@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "hourglass_parts") (type "KiCad") (uri "${KIPRJMOD}/hourglass_parts.kicad_sym") (options "") (descr "Hourglass custom symbols"))
+)

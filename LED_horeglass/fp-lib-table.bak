@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library") (type "KiCad") (uri "C:/Users/tatsu/Documents/led_matrix_hourglass/Library.pretty") (options "") (descr ""))
+)
